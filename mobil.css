@@ -1,0 +1,318 @@
+@media (max-width: 431px) {
+    /*barra azul*/
+    .contactos {
+            flex-direction: column;
+            justify-content: center;
+            gap: 4px;
+            padding: 8px 16px;
+            font-size: 13px;
+            text-align: center;
+            background-color: var(--azul2);
+            color: white;
+        }
+
+    .contacto {
+            justify-content: center;
+    }
+
+    /*menu*/
+    .barra {
+        flex-wrap: wrap;
+        padding: 10px 16px;
+        background-color: white;
+    }
+
+    .logo {
+        height: 42px;
+    }
+
+    .menuic {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 26px;
+        cursor: pointer;
+    }
+    .menu {
+        display: none;
+        width: 100%;
+    }
+
+    .menu a {
+        width: 100%;
+        height: 44px;
+        margin: 4px 0;
+        font-size: 14px;
+    }
+
+    /*caroucel*/
+    .slide-content {
+        left: 5%;
+        right: 5%;
+        max-width: none;
+        padding: 14px 16px;
+    }
+
+    .slide-content h2 {
+        font-size: 18px;
+        line-height: 1.25;
+        margin-bottom: 8px;
+        padding-bottom: 8px;
+    }
+
+    .slide-content p {
+        font-size: 12px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+    .btn_publico {
+        padding: 8px 12px;
+        font-size: 12px;
+        margin-right: 6px;
+        margin-bottom: 4px;
+    }
+    .flecha {
+        width: 30px;
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .flecha_izq {
+        left: 6px;
+    }
+
+    .flecha_der {
+        right: 6px;
+    }
+
+    /*barra info*/
+     .info {
+        flex-direction: column;
+        height: auto;
+        width: calc(100% - 32px);
+        padding: 18px 20px;
+        gap: 12px;
+        margin: -20px auto 30px;
+        text-align: center;
+    }
+
+    .info h2 {
+        font-size: 16px;
+    }
+
+    .info a {
+        width: 100%;
+    }
+
+    /*modal*/
+    .modal-contenido {
+        width: 92%;
+        padding: 24px 20px;
+    }
+
+    .modal-contenido h2 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .modal-contenido p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .btn-modal {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    /*chica lavanderia*/
+    .Chica-lavanderia .contenido {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .Chica-lavanderia figure,
+    .Chica-lavanderia .texto {
+        width: 100%;
+    }
+
+    .Chica-lavanderia h3 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .Chica-lavanderia p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+    }
+
+    .btn_azul2 {
+        display: block;
+        text-align: center;
+        padding: 12px 20px;
+    }
+
+    /*acordeon*/
+    .acordeon {
+        padding: 40px 16px;
+    }
+
+    .acordeon h1 {
+        font-size: 24px;
+        line-height: 1.25;
+        margin-bottom: 20px;
+    }
+    .acordeon-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .tarjeta-acordeon {
+        min-width: 0;
+    }
+     .acordeon_titulo figure img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .acordeon h3 {
+        font-size: 18px;
+        padding: 14px 0 10px 16px;
+    }
+
+    .icono2 {
+        padding-right: 16px;
+        font-size: 18px;
+    }
+
+    .acordeon_contenido {
+        padding: 0 16px 16px;
+    }
+
+    .acordeon p {
+        font-size: 14px;
+    }
+    /*linea de color*/
+    .linea-color {
+        padding: 36px 16px;
+        background-color: var(--azul2);
+    }
+
+    .contenido-linea h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .linea-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        text-align: center;
+    }
+
+    .linea-color p {
+        font-size: 16px;
+    }
+
+     /*proyectos*/
+    .proyectosp {
+        margin: 40px auto;
+        padding: 0 16px;
+    }
+
+    .proyectosp .titulop {
+        margin-bottom: 24px;
+    }
+
+    .proyectosp h1 {
+        font-size: 24px;
+    }
+
+    .proyectos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .tarjetap figure img {
+        height: 140px;
+    }
+
+    .proyecto-nombre {
+        font-size: 16px;
+        margin-top: 6px;
+    }
+
+     /*video*/
+    .video {
+        margin: 40px auto;
+        padding: 0 16px;
+    }
+
+    .video h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .video-contenedor {
+        clip-path: polygon(2% 0%, 100% 0%, 98% 100%, 0% 100%);
+    }
+
+     /*equipo*/
+    .Nequipo {
+        grid-template-columns: minmax(0, 1fr);
+        margin: 40px auto;
+        padding: 0 16px;
+        gap: 20px;
+    }
+    .tarjetaE{
+        display: inline-block;
+        align-items: center;
+        margin: auto;
+        border-radius: 12px;
+        height: 500px;
+    }
+    .Nequipo h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .tarjetaE img {
+        height: 300px;
+    }
+     /*formulario*/
+    .form h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .formulario {
+        width: 92%;
+        margin: 2rem auto 0 auto;
+        padding: 1.2rem;
+        border-radius: 2rem;
+    }
+
+    legend {
+        font-size: 1.4rem;
+        margin-bottom: 1.2rem;
+    }
+
+    label {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    input:not([type="submit"]),
+    textarea,
+    select {
+        width: 100%;
+        margin-bottom: 1.2rem;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+}
+
